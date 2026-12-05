@@ -1,0 +1,3 @@
+Supplementary Fig. 5 | Virus–host co-occurrence networks.
+
+a, Networks at 5 cm (left) and 20 cm (right). Circles represent microbial genomes (MAGs) and triangles represent viral genomes (vMAGs). Orange indicates genomes detected exclusively at one depth, whereas pale blue indicates genomes detected at both depths. b, Subnetworks for each ecosystem-health category at 5 cm (top) and 20 cm (bottom). Coloured nodes indicate microbial phyla, white nodes represent viruses, and node size reflects mean abundance. Edges represent strong abundance correlations (|Pearson’s r| ≥ 0.9; Benjamini–Hochberg-adjusted P < 0.05).

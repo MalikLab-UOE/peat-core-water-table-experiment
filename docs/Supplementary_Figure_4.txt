@@ -1,0 +1,3 @@
+Supplementary Fig. 4 | Shared and unique viral protein clusters.
+
+Horizontal bars show the total number of protein clusters in each group. Vertical bars show the number of clusters in each exclusive intersection, with filled dots indicating the contributing groups.

@@ -1,0 +1,35 @@
+---
+title: "Figure 1"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+root <- if (file.exists("peat-core-experiment.Rproj")) normalizePath(".") else normalizePath("..")
+stopifnot(file.exists(file.path(root,"peat-core-experiment.Rproj")))
+knitr::opts_knit$set(root.dir=root)
+knitr::opts_chunk$set(message=FALSE, warning=FALSE)
+```
+
+## Analysis
+
+Run the analysis from the original inputs in `Data/`. Results and plot
+components are written to the ignored `Tables/Recomputed/` and
+`Plots/Recomputed/` directories.
+
+```{r analysis}
+source("Scripts/Figure_1.R")
+```
+
+## Confirmed figure
+
+The retained, manually assembled figure is shown below; it is not overwritten
+by the analysis script.
+
+```{r figure, echo=FALSE, out.width="100%"}
+knitr::include_graphics(file.path(root,"Plots/Figure_1/Figure_1.png"),rel_path=FALSE)
+```
+
+```{r caption, echo=FALSE, results="asis"}
+cat(readLines(file.path(root,"docs/Figure_1.txt")),sep="\n")
+```
+

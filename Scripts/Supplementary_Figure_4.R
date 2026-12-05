@@ -1,0 +1,7 @@
+source('Scripts/common.R');source('Scripts/gene_clusters.R')
+suppressPackageStartupMessages(library(UpSetR))
+path<-file.path(Sys.getenv('PEAT_PLOTS','Plots/Recomputed'),'Supplementary_Figure_4.pdf')
+dir.create(dirname(path),recursive=TRUE,showWarnings=FALSE)
+pdf(path,width=12,height=7)
+print(upset(as.data.frame(upset_input),sets=all_groups_reversed,keep.order=TRUE,order.by='freq',nsets=6))
+dev.off()
